@@ -1,6 +1,8 @@
 <script setup>
 import GuitarImage from './GuitarImage.vue'
 import GuitarTitle from './GuitarTitle.vue';
+import GuitarDescription from './GuitarDescription.vue';
+import GuitarStock from './GuitarStock.vue';
 
 defineProps({
     guitar: {
@@ -13,12 +15,14 @@ defineProps({
 
 
 <template>
-    <div>
+    <div class="container">
         <div class="lef-column">
             <GuitarImage :title="guitar.title"/>
         </div>
         <div class="right-column">
-              <GuitarTitle :title="guitar.title"/>
+            <GuitarTitle :title="guitar.title"/>
+            <GuitarDescription :description="guitar.description"/>
+            <GuitarStock :stock="guitar.stock"/>
         </div>
     </div>
 </template>
@@ -26,8 +30,21 @@ defineProps({
 
 
 <style scoped>
+
+.container {
+    display: flex;
+    flex-direction: row;
+
+    margin-bottom: 2rem;
+}
+
 .right-column {
     margin-left: 2rem;
     width: 30%;
 }
+
+.left-column {
+    width: 70%;
+}
+
 </style>

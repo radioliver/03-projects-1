@@ -13,14 +13,14 @@ defineProps({
 
 
 <template>
-    <h1>{{ title }}</h1>
+    <h3>{{ title }}</h3>
 </template>
 
 
 
 <style scoped>
-.guitar-image {
-    margin-left: 10rem;
-    height: 12rem;
+.title {
+    font-size: 1.5rem;
+    font-weight: bold;
 }
 </style>
