@@ -3,6 +3,7 @@ import GuitarImage from './GuitarImage.vue'
 import GuitarTitle from './GuitarTitle.vue';
 import GuitarDescription from './GuitarDescription.vue';
 import GuitarStock from './GuitarStock.vue';
+import GuitarRating from './GuitarRating.vue';
 
 defineProps({
     guitar: {
@@ -22,7 +23,8 @@ defineProps({
         <div class="right-column">
             <GuitarTitle :title="guitar.title"/>
             <GuitarDescription :description="guitar.description"/>
-            <GuitarStock :stock="guitar.stock"/>
+            <GuitarStock :guitar="guitar"/>
+            <GuitarRating :rating="guitar.rating"/>
         </div>
     </div>
 </template>

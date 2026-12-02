@@ -1,8 +1,8 @@
 <script setup>
 
 defineProps({
-    stock: {
-        type: String,
+    guitar: {
+        type: Object,
         required: true
     }
 })
@@ -13,8 +13,8 @@ defineProps({
 
 
 <template>
-    <p v-if="stock.stock > 3" style="color: green;">In stock: {{ stock.stock }}</p>
-    <p v-else-if="stock.stock > 0" style="color: orange;">Only {{ stock.stock }} left in stock!</p>
+    <p v-if="guitar.stock > 3" style="color: green;">In stock: {{ guitar.stock }}</p>
+    <p v-else-if="guitar.stock < 3 && guitar.stock > 0" style="color: orange;">Only {{ guitar.stock }} left in stock!</p>
     <p v-else style="color: red;">Out of stock</p>
 </template>
 
