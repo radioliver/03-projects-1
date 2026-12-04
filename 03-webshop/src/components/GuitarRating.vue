@@ -13,13 +13,8 @@ defineProps({
 
 
 <template>
-    const star = '★';
-    const emptyStar = '☆';
-
     <p>
-        <span v-for="n in 5" :key="n">
-            {{ n <= rating ? star : emptyStar }}
-        </span> 
+        {{ '★'.repeat(rating) + '☆'.repeat(5 - rating) + ' (' + rating + ')' }}
     </p>
 </template>
 
